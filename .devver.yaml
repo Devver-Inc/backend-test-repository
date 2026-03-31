@@ -1,0 +1,6 @@
+project: nest-swagger-test
+services:
+  api:
+    root: .
+    build: bun run build
+    start: bun run start
